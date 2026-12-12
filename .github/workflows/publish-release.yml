@@ -7,4 +7,4 @@ on:
 
 jobs:
   publish:
-    uses: shlinkio/github-actions/.github/workflows/php-lib-publish-release.yml@main
+    uses: getshlink/github-actions/.github/workflows/php-lib-publish-release.yml@main
